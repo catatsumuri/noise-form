@@ -15,12 +15,14 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        // User::factory(10)->create();
-
-        User::factory()->create([
-            'name' => 'Test User',
-            'email' => 'test@example.com',
-        ]);
+        // Factories need Faker, which is not installed with --no-dev.
+        User::firstOrNew(['email' => 'test@example.com'])
+            ->forceFill([
+                'name' => 'Test User',
+                'password' => 'password',
+                'email_verified_at' => now(),
+            ])
+            ->save();
 
         $this->call(UpdateSeeder::class);
         $this->call(InquirySeeder::class);
