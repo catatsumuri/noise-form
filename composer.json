@@ -16,7 +16,7 @@
         "laravel/react-starter-kit": "*"
     },
     "require": {
-        "php": "^8.3",
+        "php": "^8.4.1",
         "erag/laravel-lang-sync-inertia": "^2.2",
         "inertiajs/inertia-laravel": "^3.0",
         "laravel-lang/common": "^6.8",

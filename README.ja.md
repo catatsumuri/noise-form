@@ -18,7 +18,7 @@ Laravel・Inertia・React・TypeScript・Tailwind CSSで構築したスタジオ
 
 ## Laravelで開発する
 
-PHP 8.3以上、Composer、Node 22（CIの使用バージョン）を使用します。ローカルDBの標準設定はSQLiteです。
+PHP 8.4.1以上、Composer、Node 22（CIの使用バージョン）を使用します。ローカルDBの標準設定はSQLiteです。
 
 ```bash
 git clone https://github.com/catatsumuri/noise-form.git

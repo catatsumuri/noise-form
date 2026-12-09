@@ -18,7 +18,7 @@ Projects, services, and other landing-page copy are written directly in `welcome
 
 ## Laravel development
 
-Use PHP 8.3+, Composer, and Node 22 (used in CI). SQLite is the default local database.
+Use PHP 8.4.1+, Composer, and Node 22 (used in CI). SQLite is the default local database.
 
 ```bash
 git clone https://github.com/catatsumuri/noise-form.git
